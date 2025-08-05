@@ -1,0 +1,53 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="newstyle.css">
+</head>
+<body>
+    
+    <h1>Share your thoughts..</h1>
+    <div class="container">
+    <form>
+        <div class="grp1">
+        <input type="text" placeholder="Title"> <br>
+        </div>
+        <div class="grp2">
+        <input type="text" placeholder="Write your post"><br>
+        </div>
+        <button>post</button>
+
+    </form>
+    </div>
+   <script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Share Your Thoughts</title>
+  <link rel="stylesheet" href="newstyle.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Share your thoughts..</h1>
+
+    <form id="postForm">
+      <input type="text" id="title" placeholder="Title" required />
+      <textarea id="content" placeholder="Write your post" rows="4" required></textarea>
+      <button type="submit">Post</button>
+    </form>
+
+    <button id="togglePostsBtn" class="shared-posts-btn">Show Shared Posts</button>
+
+    <div id="postsContainer" class="posts-container"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
